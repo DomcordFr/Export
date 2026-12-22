@@ -1,0 +1,16 @@
+.git
+.git/**
+.github
+.github/**
+.vscode
+.vscode/**
+.env
+.env.*
+scripts
+scripts/**
+server.py
+run.sh
+run.bat
+wrangler.jsonc
+README.md
+LICENSE
